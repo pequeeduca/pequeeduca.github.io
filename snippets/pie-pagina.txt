@@ -1,0 +1,44 @@
+===============================================================
+PEQUEEDUCA DIGITAL — PIE DE PÁGINA (CONTACTO + REDES)
+Pegar en Google Sites: Insertar → Código de inserción
+===============================================================
+
+CÓDIGO HTML (bloque "Código de inserción"):
+
+<div style="font-family:Arial,sans-serif;background:#2B2B4C;color:#F1F1FA;border-top:6px solid #FFC93C;border-radius:16px;padding:24px;">
+
+  <h2 style="color:#FFC93C;font-size:20px;margin:0 0 8px;">Contacto</h2>
+  <p style="margin:4px 0;">Correo: <a href="mailto:pequeeduca@gmail.com" style="color:#FFD9A0;">pequeeduca@gmail.com</a></p>
+  <p style="margin:4px 0;">Teléfono: <a href="tel:+573158580552" style="color:#FFD9A0;">315 858 0552</a></p>
+  <p style="margin:4px 0;">Dirección: Centro Comercial Gran Manzana, barrio La Carolina, Diagonal 38A #82-12, Piso 2, local 10.</p>
+  <p style="margin:4px 0;">Horario: lunes a viernes de 8:00 a. m. a 5:00 p. m.</p>
+
+  <h2 style="color:#FFC93C;font-size:20px;margin:18px 0 8px;">Redes sociales</h2>
+  <p style="margin:4px 0;">Síguenos para ver juegos nuevos cada semana.</p>
+  <p style="margin:10px 0;">
+    <a href="#" style="display:inline-block;background:#FFC93C;color:#2B2B4C;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:999px;margin-right:8px;">Facebook</a>
+    <a href="#" style="display:inline-block;background:#FFC93C;color:#2B2B4C;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:999px;margin-right:8px;">Instagram</a>
+    <a href="#" style="display:inline-block;background:#FFC93C;color:#2B2B4C;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:999px;margin-right:8px;">YouTube</a>
+    <a href="#" style="display:inline-block;background:#FFC93C;color:#2B2B4C;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:999px;">TikTok</a>
+  </p>
+
+  <hr style="border:none;border-top:1px solid rgba(255,255,255,.25);margin:18px 0;">
+
+  <p style="font-size:13px;color:#C9C9E0;text-align:center;margin:0;">
+    © 2026 PequeEduca Digital · Trabajo académico de Camila Andrea Santana Ortega · Aprender jugando
+  </p>
+</div>
+
+---------------------------------------------------------------
+TEXTO SIMPLE (si prefieres pegarlo como texto):
+---------------------------------------------------------------
+
+Contacto
+Correo: pequeeduca@gmail.com
+Teléfono: 315 858 0552
+Dirección: Centro Comercial Gran Manzana, barrio La Carolina, Diagonal 38A #82-12, Piso 2, local 10.
+Horario: lunes a viernes de 8:00 a. m. a 5:00 p. m.
+
+Redes sociales: Facebook · Instagram · YouTube · TikTok (enlaces provisionales #)
+
+© 2026 PequeEduca Digital · Trabajo académico de Camila Andrea Santana Ortega · Aprender jugando

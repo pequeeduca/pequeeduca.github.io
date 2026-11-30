@@ -1,0 +1,44 @@
+===============================================================
+PEQUEEDUCA DIGITAL — MAPA SATELITAL (GOOGLE MAPS)
+Pegar en Google Sites: Insertar → Código de inserción
+===============================================================
+
+CÓDIGO HTML (bloque "Código de inserción"):
+
+<iframe
+  title="Ubicación satelital de PequeEduca Digital"
+  src="https://maps.google.com/maps?q=10.3994761,-75.4596886&t=k&z=18&output=embed"
+  width="100%"
+  height="450"
+  style="border:0;border-radius:16px;box-shadow:0 6px 18px rgba(43,43,76,.15);"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  allowfullscreen>
+</iframe>
+
+---------------------------------------------------------------
+CÓMO PERSONALIZARLO
+---------------------------------------------------------------
+1. La ubicación ya está configurada con las coordenadas de la
+   Centro Comercial Gran Manzana (10.3994761, -75.4596886).
+2. Si cambia la dirección, busca el punto en Google Maps,
+   clic derecho → "¿Qué hay aquí?" y copia las coordenadas
+   que aparecen en la URL (ej: @10.3994761,-75.4596886).
+3. Reemplaza esas coordenadas en el parámetro q= del src.
+4. Parámetros:
+   - t=k   → vista SATÉLITAL (importante para el requisito)
+   - t=m   → vista de mapa normal
+   - z=18  → zoom (16 = más alejado, 20 = más cercano)
+5. Deja width="100%" para que se adapte al ancho de la página.
+
+ENLACE PARA ABRIR EN GOOGLE MAPS:
+https://www.google.com/maps/place/Centro+Comercial+Gran+Manzana/@10.3994761,-75.4622635,862m/data=!3m2!1e3!4b1!4m6!3m5!1s0x8ef625ea7b6794ed:0x592246709e8d04ac!8m2!3d10.3994761!4d-75.4596886!16s%2Fg%2F11gkb4zp64
+
+---------------------------------------------------------------
+TEXTO PARA ACOMPAÑAR EL MAPA
+---------------------------------------------------------------
+
+Ubicación satelital
+Encuentra PequeEduca Digital en el mapa: Centro Comercial Gran Manzana, barrio La Carolina.
+Dirección: Centro Comercial Gran Manzana, barrio La Carolina, Diagonal 38A #82-12, Piso 2, local 10.
+Horario: lunes a viernes de 8:00 a. m. a 5:00 p. m.

@@ -1,0 +1,9 @@
+Carpeta del favicon (ícono de la URL)
+=====================================
+
+Aquí irá el favicon: un PNG cuadrado de 48x48 px o más (ideal 512x512).
+
+  favicon/favicon.png
+
+En la Fase 2 se agregará la etiqueta en el HTML:
+  <link rel="icon" type="image/png" href="favicon/favicon.png">

@@ -1,0 +1,43 @@
+===============================================================
+PEQUEEDUCA DIGITAL — CÓDIGO QR DEL VIDEO DE BIENVENIDA
+Pegar en Google Sites: Insertar → Código de inserción
+===============================================================
+
+CÓDIGO HTML (bloque "Código de inserción"):
+
+<div style="text-align:center;font-family:Arial,sans-serif;background:#FFFFFF;border:3px dashed #2B2B4C;border-radius:20px;padding:24px;max-width:420px;margin:0 auto;">
+  <img src="URL_DE_TU_IMAGEN_QR_SUBIDA"
+       alt="Código QR que abre el video de bienvenida de PequeEduca Digital"
+       width="240" height="240"
+       style="display:block;margin:0 auto 16px;border-radius:12px;">
+  <p style="font-size:20px;font-weight:bold;color:#2B2B4C;margin:0 0 8px;">
+    Video de bienvenida
+  </p>
+  <p style="font-size:16px;color:#55557A;margin:0;">
+    Apunta la cámara del celular al código y descubre cómo se ve aprender jugando.
+  </p>
+</div>
+
+---------------------------------------------------------------
+IMÁGENES QR GENERADAS (carpeta img/)
+---------------------------------------------------------------
+img/qr-video.png   512x512 px  (para subir a Google Sites)
+img/qr-video.svg   512x512 px  (versión vectorial)
+
+*** IMPORTANTE: el QR actual apunta a un enlace de ejemplo. ***
+Cuando tengas el enlace real del video (YouTube no listado),
+vuelve a generarlo con este enlace:
+
+  https://api.qrserver.com/v1/create-qr-code/?size=512x512&data=AQUI_VA_TU_ENLACE
+
+o genera el QR en cualquier generador gratuito con esa URL.
+
+---------------------------------------------------------------
+TEXTO PARA ACOMPAÑAR EL QR
+---------------------------------------------------------------
+
+Video de bienvenida
+Apunta la cámara del celular al código y descubre cómo se ve aprender jugando.
+
+En el video te mostramos cómo tomamos un ejercicio del libro y lo convertimos
+en un juego para toda la clase.

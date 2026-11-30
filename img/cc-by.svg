@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" role="img" aria-labelledby="cc-t">
+  <title id="cc-t">Licencia Creative Commons Atribución 4.0 Internacional</title>
+  <rect x="1" y="1" width="118" height="30" rx="5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+
+  <!-- Círculo CC -->
+  <circle cx="17" cy="16" r="12" fill="#000000"/>
+  <text x="17" y="21" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">CC</text>
+
+  <!-- Ícono de atribución (persona) -->
+  <g fill="#000000">
+    <circle cx="45" cy="9" r="4"/>
+    <path d="M38 24 q7 -10 14 0 z"/>
+    <path d="M40.5 21 h9 v3 h-9 z"/>
+  </g>
+
+  <!-- Texto -->
+  <text x="60" y="21" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#000000">BY 4.0</text>
+</svg>

@@ -1,0 +1,27 @@
+===============================================================
+PEQUEEDUCA DIGITAL — TEXTO FINAL: PÁGINA MISIÓN
+Pegar en Google Sites como texto normal (Insertar → Texto)
+===============================================================
+
+TÍTULO DE LA PÁGINA
+Nuestra misión
+
+LEMA
+Aprender jugando
+
+¿ PARA QUÉ EXISTIMOS ?
+Hacer que los niños aprendan de forma interactiva. Transformamos las actividades de los textos escolares en juegos digitales que despiertan su curiosidad y los motivan a seguir aprendiendo, en el colegio o en casa.
+
+Trabajamos con las escuelas y con las familias para que cada ejercicio tenga una versión lúdica: una sopa de letras para repasar vocabulario, un crucigramas para repasar una lección de ciencias o un reto de opción múltiple para practicar matemáticas.
+
+CÓMO TRABAJAMOS
+- Escuchamos al docente y a los padres de familia, y revisamos el libro de texto.
+- Convertimos los ejercicios en juegos con Educaplay.
+- Entregamos un enlace listo para que los niños jueguen.
+
+IMAGEN SUGERIDA
+img/mision.svg — docente mostrando un juego de letras en la pizarra a una niña sentada.
+(Texto alternativo: "Ilustración de una docente mostrando un juego de letras en la pizarra a una niña sentada.")
+
+PIE DE IMAGEN
+Nuestra misión: convertir cada ejercicio en un juego.

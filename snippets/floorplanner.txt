@@ -1,0 +1,53 @@
+===============================================================
+PEQUEEDUCA DIGITAL — PLANO DE FLOOR PLANNER
+Pegar en Google Sites: Insertar → Código de inserción
+===============================================================
+
+OPCIÓN A — PLANO COMO IMAGEN (más simple y recomendada)
+---------------------------------------------------------------
+
+1. En Floor Planner: File → Export → Image (PNG, ancho 1600 px o más).
+2. Sube la imagen a Google Sites: Insertar → Imágenes → Subir.
+3. Alternativa con HTML (bloque "Código de inserción"):
+
+<div style="text-align:center;font-family:Arial,sans-serif;">
+  <img src="URL_DE_TU_PLANO_SUBIDO"
+       alt="Plano de las instalaciones de PequeEduca Digital creado con Floor Planner: sala de juegos, recepción, área de trabajo y rincón de grabación"
+       width="100%" style="border:3px solid #2B2B4C;border-radius:16px;">
+  <p style="font-size:14px;color:#55557A;margin-top:8px;">
+    Plano de las instalaciones de PequeEduca Digital · Creado con Floor Planner
+  </p>
+</div>
+
+OPCIÓN B — PLANO EMbebido (si Floor Planner te da un enlace público)
+---------------------------------------------------------------
+
+<iframe
+  title="Plano de instalaciones de PequeEduca Digital creado con Floor Planner"
+  src="https://floorplanner.com/projects/192074659/editor?token=eyJhbGciOiJFUzI1NiJ9.eyJhY3Rpb24iOiJtYW5hZ2UiLCJtb2RlbCI6IlByb2plY3QiLCJpZCI6MTkyMDc0NjU5LCJpYXQiOjE3OTYwNTk4NzgsImV4cCI6MTc5NzI2OTQ3OH0.pyTVpviMgbEBKaikUdj_9Q4W6G59TZF_1nxYIWbNlDEJfqXC3Vx5HOTqDO9onBFaILoDmhIhPZOctFLzJaLcow"
+  width="100%"
+  height="600"
+  style="border:3px solid #2B2B4C;border-radius:16px;background:#FFF3D6;"
+  loading="lazy">
+</iframe>
+
+---------------------------------------------------------------
+CÓMO PERSONALIZARLO
+---------------------------------------------------------------
+- Reemplaza URL_DE_TU_PLANO_SUBIDO por el enlace de la imagen subida
+  (Google Sites la deja en "Insertar → Imágenes → Subir" sin necesidad
+  de código; esta opción es solo si quieres el borde redondeado).
+- width="100%" → el plano se adapta al ancho de la página ✅
+- height="600" → sube a 700 si el plano es muy horizontal.
+
+---------------------------------------------------------------
+TEXTO PARA ACOMPAÑAR EL PLANO
+---------------------------------------------------------------
+
+Plano de Floor Planner
+Espacio de trabajo, sala de juegos, recepción y área de grabación de videos.
+
+¿Qué muestra el plano?
+Un local de 90 m² con un área de trabajo para el equipo, una sala donde
+los niños prueban los juegos antes de publicarlos, recepción y un rincón
+para grabar los videos de bienvenida.

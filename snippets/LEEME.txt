@@ -1,0 +1,41 @@
+Carpeta de fragmentos para Google Sites
+======================================
+
+Archivos .txt con el código listo para copiar y pegar en Google Sites.
+
+FORMA DE USO EN GOOGLE SITES
+1. Abre el archivo .txt y copia el contenido.
+2. En Google Sites: Insertar → Código de inserción (bloque "embed").
+3. Pega el código y pulsa "Insertar".
+
+CONTENIDO ACTUAL
+----------------
+textos-inicio.txt        Textos finales de la página Inicio
+textos-mision.txt        Texto final de Misión
+textos-vision.txt        Texto final de Visión
+textos-instalaciones.txt Texto final de Instalaciones
+textos-juegos.txt        Texto final de Juegos
+licencia-cc.txt          Bloque de licencia Creative Commons BY 4.0
+pie-pagina.txt           Pie de página con contacto y redes sociales
+mapa.txt                 Iframe de Google Maps en vista satelital (t=k)
+qr-video.txt             Código QR del video de bienvenida + frase
+educaplay.txt            3 tarjetas con los juegos embebidos
+floorplanner.txt         Plano de Floor Planner (imagen o iframe)
+
+IMÁGENES PARA SUBIR A SITES
+---------------------------
+img/qr-video.png         Código QR 512x512 (regenerar con el enlace real)
+img/cc-by.svg            Distintivo de la licencia CC BY 4.0
+img/hero.svg             Ilustración del banner de Inicio
+img/mision.svg           Ilustración de la Misión
+img/vision.svg           Ilustración de la Visión
+img/plano-90m2.jpg     Plano real de las instalaciones (banner)
+img/juegos.svg           Ilustración de los juegos
+
+PENDIENTE (datos tuyos)
+-----------------------
+- Enlace del video (YouTube no listado) → regenerar el QR
+- Enlaces reales de las redes sociales → reemplazar los #
+
+NOTA: los bloques de texto largo también pueden pegarse directamente
+como texto normal de Google Sites (Insertar → Texto).

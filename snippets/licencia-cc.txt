@@ -1,0 +1,31 @@
+===============================================================
+PEQUEEDUCA DIGITAL — BLOQUE DE LICENCIA CREATIVE COMMONS
+Pegar en Google Sites: Insertar → Código de inserción
+===============================================================
+
+CÓDIGO HTML (bloque "Código de inserción"):
+
+<a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="Creative Commons" width="88" height="31" style="vertical-align:middle;border:none">
+  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="Atribución" width="88" height="31" style="vertical-align:middle;border:none">
+  <span style="font-family:Arial,sans-serif;font-size:14px">
+    Esta obra está bajo una licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+  </span>
+</a>
+
+---------------------------------------------------------------
+TEXTO SIMPLE (si prefieres pegarlo como texto):
+---------------------------------------------------------------
+
+Licenciamiento
+Esta obra está bajo una licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+Ver licencia: https://creativecommons.org/licenses/by/4.0/
+
+---------------------------------------------------------------
+SI SUBES EL DISTINTIVO COMO IMAGEN (alternativa sin internet):
+---------------------------------------------------------------
+
+Sube a Google Sites: img/cc-by.svg  (o conviértelo a PNG de 120x32 px)
+
+<img src="URL_DE_TU_IMAGEN_SUBIDA" alt="Creative Commons Atribución 4.0" width="120" height="32">
+Esta obra está bajo una licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).

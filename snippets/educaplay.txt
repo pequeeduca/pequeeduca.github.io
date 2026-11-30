@@ -1,0 +1,77 @@
+===============================================================
+PEQUEEDUCA DIGITAL — JUEGOS DE EDUCAPLAY (3 tarjetas)
+Pegar en Google Sites: Insertar → Código de inserción
+===============================================================
+
+CÓDIGO HTML (bloque "Código de inserción"):
+
+<div style="font-family:Arial,sans-serif;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+
+  <!-- TARJETA 1 -->
+  <div style="background:#FFFFFF;border:3px solid #2B2B4C;border-radius:20px;padding:18px;box-shadow:0 6px 18px rgba(43,43,76,.12);">
+    <h3 style="margin:0 0 6px;font-size:18px;color:#2B2B4C;">Crucigrama de números</h3>
+    <p style="margin:0 0 12px;font-size:14px;color:#55557A;">Repasa las tablas de multiplicar completando las palabras cruzadas.</p>
+    <iframe
+      title="Crucigrama de números creado con Educaplay"
+      src="https://es.educaplay.com/recursos-educativos/31732075-crucigrama_de_numeros.html"
+      width="100%"
+      height="420"
+      style="border:2px solid #2B2B4C;border-radius:14px;background:#E7F9F1;"
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <!-- TARJETA 2 -->
+  <div style="background:#FFFFFF;border:3px solid #2B2B4C;border-radius:20px;padding:18px;box-shadow:0 6px 18px rgba(43,43,76,.12);">
+    <h3 style="margin:0 0 6px;font-size:18px;color:#2B2B4C;">Sopa de letras: animales</h3>
+    <p style="margin:0 0 12px;font-size:14px;color:#55557A;">Encuentra los nombres de los animales escondidos en la cuadrícula.</p>
+    <iframe
+      title="Sopa de letras de animales creada con Educaplay"
+      src="https://es.educaplay.com/recursos-educativos/31732265-sopa_de_letras_animales.html"
+      width="100%"
+      height="420"
+      style="border:2px solid #2B2B4C;border-radius:14px;background:#E7F9F1;"
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <!-- TARJETA 3 -->
+  <div style="background:#FFFFFF;border:3px solid #2B2B4C;border-radius:20px;padding:18px;box-shadow:0 6px 18px rgba(43,43,76,.12);">
+    <h3 style="margin:0 0 6px;font-size:18px;color:#2B2B4C;">Memoria: animales y su alimentación</h3>
+    <p style="margin:0 0 12px;font-size:14px;color:#55557A;">Relaciona cada animal con lo que come y gana puntos con cada acierto.</p>
+    <iframe
+      title="Memoria sobre animales y su alimentación creado con Educaplay"
+      src="https://es.educaplay.com/recursos-educativos/31732414-animales_y_su_alimentacion.html"
+      width="100%"
+      height="420"
+      style="border:2px solid #2B2B4C;border-radius:14px;background:#E7F9F1;"
+      loading="lazy">
+    </iframe>
+  </div>
+
+</div>
+
+---------------------------------------------------------------
+CÓMO PERSONALIZARLO
+---------------------------------------------------------------
+1. En Educaplay, abre tu actividad → Compartir → Copiar enlace
+   (o "Insertar" y copiar el código).
+2. Reemplaza https://es.educaplay.com/recursos-educativos/31732075-crucigrama_de_numeros.html, _2 y _3 por cada enlace.
+3. Verificación del ancho:
+   - width="100%"  → el juego ocupa todo el ancho de la tarjeta ✅
+   - height="420"  → altura suficiente para que no aparezca scroll ✅
+   - Si el juego se ve corto, sube height a 480 o 520.
+4. Si prefieres UN solo juego por bloque, borra las tarjetas que no uses.
+
+---------------------------------------------------------------
+TIENE MÁS DE 3 JUEGOS
+---------------------------------------------------------------
+Copia y pega un bloque entero de tarjeta y cambia el título,
+la descripción y el enlace.
+
+---------------------------------------------------------------
+TEXTOS DE LAS TARJETAS
+---------------------------------------------------------------
+Crucigrama de números — Repasa las tablas de multiplicar completando las palabras cruzadas.
+Sopa de letras: animales — Encuentra los nombres de los animales escondidos en la cuadrícula.
+Memoria: animales y su alimentación — Relaciona cada animal con lo que come y gana puntos con cada acierto.

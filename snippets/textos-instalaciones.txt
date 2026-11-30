@@ -1,0 +1,33 @@
+===============================================================
+PEQUEEDUCA DIGITAL — TEXTO FINAL: PÁGINA INSTALACIONES
+Pegar en Google Sites como texto normal (Insertar → Texto)
+===============================================================
+
+TÍTULO DE LA PÁGINA
+Diseño de instalaciones físicas
+
+LEMA
+Aprender jugando
+
+INTRODUCCIÓN
+Así se distribuye nuestra oficina-taller, diseñada con la herramienta Floor Planner.
+
+PLANO DE FLOOR PLANNER
+Espacio de trabajo, sala de juegos, recepción y área de grabación de videos. Instalación de 90 m².
+
+¿ QUÉ MUESTRA EL PLANO ?
+Un local de 90 m² con un área de trabajo para el equipo, una sala donde los niños prueban los juegos antes de publicarlos, recepción y un rincón para grabar los videos de bienvenida.
+Enlace al plano: pegar el contenido completo de floorplanner.txt
+
+UBICACIÓN SATELITAL
+Encuentra PequeEduca Digital en el mapa: Centro Comercial Gran Manzana, barrio La Carolina.
+
+Dirección: Centro Comercial Gran Manzana, barrio La Carolina, Diagonal 38A #82-12, Piso 2, local 10.
+Horario: lunes a viernes de 8:00 a. m. a 5:00 p. m.
+
+IFRAME SATELITAL (Insertar → Código de inserción):
+<iframe title="Ubicación satelital de PequeEduca Digital" src="https://maps.google.com/maps?q=10.3994761,-75.4596886&t=k&z=18&output=embed" width="100%" height="450" style="border:0;border-radius:16px;" loading="lazy" allowfullscreen></iframe>
+
+IMAGEN SUGERIDA
+img/plano-90m2.jpg — plano real de la instalación de 90 m².
+(Texto alternativo: "Plano de las instalaciones de PequeEduca Digital con área de trabajo, sala de juegos, recepción y área de grabación, 90 metros cuadrados.")

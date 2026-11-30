@@ -1,0 +1,27 @@
+===============================================================
+PEQUEEDUCA DIGITAL — TEXTO FINAL: PÁGINA VISIÓN
+Pegar en Google Sites como texto normal (Insertar → Texto)
+===============================================================
+
+TÍTULO DE LA PÁGINA
+Nuestra visión
+
+LEMA
+Aprender jugando
+
+¿ ADÓNDE QUEREMOS LLEGAR ?
+Ser, en cinco años, una empresa reconocida por llevar la educación infantil al mundo digital con juegos educativos. Queremos que ningún niño sienta que estudiar es aburrido.
+
+Imaginamos un futuro en el que cada salón de clases cuente con una biblioteca de juegos creados a partir de sus propios libros, en español y con temas adaptados a cada grado.
+
+NUESTRAS METAS
+- Llegar a más escuelas del país con juegos gratuitos.
+- Formar a los docentes en el uso de herramientas digitales.
+- Que cada niño asocie el aprendizaje con diversión.
+
+IMAGEN SUGERIDA
+img/vision.svg — niño mirando por un telescopio hacia un planeta con las letras ABC.
+(Texto alternativo: "Ilustración de un niño mirando por un telescopio hacia un planeta con las letras ABC y una estrella.")
+
+PIE DE IMAGEN
+Hacia dónde queremos llegar en cinco años.

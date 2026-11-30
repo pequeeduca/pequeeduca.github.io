@@ -1,0 +1,42 @@
+===============================================================
+PEQUEEDUCA DIGITAL — TEXTO FINAL: PÁGINA JUEGOS
+Pegar en Google Sites como texto normal (Insertar → Texto)
+===============================================================
+
+TÍTULO DE LA PÁGINA
+Juegos interactivos
+
+LEMA
+Aprender jugando
+
+INTRODUCCIÓN
+Actividades creadas con Educaplay a partir de los ejercicios de los libros del colegio.
+
+TÍTULO DE SECCIÓN
+Elige tu reto
+
+SUBTÍTULO
+Cada tarjeta tendrá el juego embebido listo para jugar desde el navegador.
+
+TARJETA 1
+Crucigrama de números
+Repasa las tablas de multiplicar completando las palabras cruzadas.
+https://es.educaplay.com/recursos-educativos/31732075-crucigrama_de_numeros.html
+
+TARJETA 2
+Sopa de letras: animales
+Encuentra los nombres de los animales escondidos en la cuadrícula.
+https://es.educaplay.com/recursos-educativos/31732265-sopa_de_letras_animales.html
+
+TARJETA 3
+Memoria: animales y su alimentación
+Relaciona cada animal con lo que come y gana puntos con cada acierto.
+https://es.educaplay.com/recursos-educativos/31732414-animales_y_su_alimentacion.html
+
+LLAMADO A LA ACCIÓN
+Escríbenos y convertimos los ejercicios de tu libro en una actividad digital.
+Botón: Solicitar un juego (correo pequeeduca@gmail.com)
+
+IMAGEN SUGERIDA
+img/juegos.svg — mando de videojuego sobre una sopa de letras con la etiqueta Educaplay.
+(Texto alternativo: "Ilustración de un mando de videojuego sobre una sopa de letras con palabras cruzadas y la etiqueta Educaplay.")

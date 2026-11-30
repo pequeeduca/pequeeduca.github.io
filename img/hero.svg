@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="hero-t hero-d">
+  <title id="hero-t">Dos niños jugando con juegos educativos</title>
+  <desc id="hero-d">Ilustración de dos niños frente a una tablet gigante con letras y un rompecabezas, representando aprender jugando.</desc>
+
+  <rect width="600" height="400" rx="24" fill="#EAF4FF"/>
+
+  <!-- Sol y nubes -->
+  <circle cx="515" cy="88" r="36" fill="#FFC93C" stroke="#2B2B4C" stroke-width="4"/>
+  <ellipse cx="120" cy="72" rx="58" ry="26" fill="#FFFFFF" stroke="#2B2B4C" stroke-width="3"/>
+  <ellipse cx="330" cy="52" rx="46" ry="20" fill="#FFFFFF" stroke="#2B2B4C" stroke-width="3"/>
+
+  <!-- Piso -->
+  <rect x="0" y="312" width="600" height="88" fill="#2FBF87"/>
+  <rect x="0" y="312" width="600" height="8" fill="#2B2B4C" opacity="0.25"/>
+
+  <!-- Tablet / libro gigante -->
+  <rect x="238" y="176" width="124" height="150" rx="14" fill="#FFFFFF" stroke="#2B2B4C" stroke-width="5"/>
+  <rect x="238" y="176" width="124" height="34" rx="14" fill="#A66CFF" stroke="#2B2B4C" stroke-width="5"/>
+  <rect x="254" y="226" width="40" height="40" rx="8" fill="#FFC93C" stroke="#2B2B4C" stroke-width="4"/>
+  <rect x="306" y="226" width="40" height="40" rx="8" fill="#2E86DE" stroke="#2B2B4C" stroke-width="4"/>
+  <rect x="254" y="276" width="92" height="34" rx="8" fill="#FF6B4A" stroke="#2B2B4C" stroke-width="4"/>
+  <circle cx="300" cy="338" r="9" fill="#FFFFFF" stroke="#2B2B4C" stroke-width="4"/>
+
+  <!-- Letras flotantes -->
+  <g font-family="Verdana, sans-serif" font-weight="bold" font-size="30">
+    <rect x="88" y="150" width="52" height="52" rx="12" fill="#FFC93C" stroke="#2B2B4C" stroke-width="4"/>
+    <text x="114" y="187" text-anchor="middle" fill="#2B2B4C">A</text>
+    <rect x="456" y="176" width="52" height="52" rx="12" fill="#A66CFF" stroke="#2B2B4C" stroke-width="4"/>
+    <text x="482" y="213" text-anchor="middle" fill="#FFFFFF">B</text>
+    <rect x="66" y="240" width="52" height="52" rx="12" fill="#FF6B4A" stroke="#2B2B4C" stroke-width="4"/>
+    <text x="92" y="277" text-anchor="middle" fill="#FFFFFF">C</text>
+  </g>
+
+  <!-- Niña izquierda -->
+  <g stroke="#2B2B4C" stroke-width="4" stroke-linecap="round">
+    <rect x="160" y="262" width="16" height="52" rx="8" fill="#2E86DE"/>
+    <rect x="192" y="262" width="16" height="52" rx="8" fill="#2E86DE"/>
+    <ellipse cx="164" cy="318" rx="16" ry="9" fill="#2B2B4C" stroke="none"/>
+    <ellipse cx="204" cy="318" rx="16" ry="9" fill="#2B2B4C" stroke="none"/>
+    <rect x="150" y="188" width="70" height="84" rx="22" fill="#FF6B4A"/>
+    <path d="M150 214 L126 252" fill="none"/>
+    <path d="M220 214 L244 252" fill="none"/>
+    <circle cx="185" cy="156" r="34" fill="#F7C89B"/>
+    <path d="M152 150 q10 -36 46 -32 q22 3 26 30 q-16 -16 -38 -14 q-22 2 -34 16 z" fill="#3B2A22" stroke="none"/>
+    <circle cx="174" cy="156" r="4" fill="#2B2B4C" stroke="none"/>
+    <circle cx="196" cy="156" r="4" fill="#2B2B4C" stroke="none"/>
+    <path d="M176 170 q9 8 18 0" fill="none"/>
+  </g>
+
+  <!-- Niño derecha -->
+  <g stroke="#2B2B4C" stroke-width="4" stroke-linecap="round">
+    <rect x="416" y="262" width="16" height="52" rx="8" fill="#2B2B4C"/>
+    <rect x="448" y="262" width="16" height="52" rx="8" fill="#2B2B4C"/>
+    <ellipse cx="420" cy="318" rx="16" ry="9" fill="#2B2B4C" stroke="none"/>
+    <ellipse cx="460" cy="318" rx="16" ry="9" fill="#2B2B4C" stroke="none"/>
+    <rect x="406" y="188" width="70" height="84" rx="22" fill="#2FBF87"/>
+    <path d="M406 214 L382 252" fill="none"/>
+    <path d="M476 214 L500 252" fill="none"/>
+    <circle cx="441" cy="156" r="34" fill="#F7C89B"/>
+    <path d="M408 152 q6 -34 40 -34 q30 0 32 34 q-14 -14 -38 -12 q-22 2 -34 12 z" fill="#2B2B4C" stroke="none"/>
+    <circle cx="430" cy="156" r="4" fill="#2B2B4C" stroke="none"/>
+    <circle cx="452" cy="156" r="4" fill="#2B2B4C" stroke="none"/>
+    <path d="M432 170 q9 8 18 0" fill="none"/>
+  </g>
+
+  <!-- Rompecabezas flotante -->
+  <g stroke="#2B2B4C" stroke-width="4">
+    <path d="M300 96 h34 a12 12 0 0 1 12 12 v10 a12 12 0 0 0 0 24 v10 a12 12 0 0 1 -12 12 h-34 a12 12 0 0 1 -12 -12 v-10 a12 12 0 0 0 0 -24 v-10 a12 12 0 0 1 12 -12 z" fill="#FFC93C"/>
+  </g>
+</svg>

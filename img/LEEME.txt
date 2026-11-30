@@ -1,0 +1,14 @@
+Carpeta de imágenes
+===================
+
+Aquí guardarás las imágenes del sitio (formato .png o .jpg).
+
+Sugerencias de nombres:
+  img/banner-inicio.jpg      -> imagen destacada del banner de Inicio
+  img/mision.jpg             -> imagen de la página Misión
+  img/vision.jpg             -> imagen de la página Visión
+  img/instalaciones.jpg      -> foto o captura del local
+  img/juegos.jpg             -> imagen de niños jugando
+  img/redes.png              -> imagen para compartir en redes
+
+Las imágenes grandes se recomiendan con un ancho de 1200 px máximo.

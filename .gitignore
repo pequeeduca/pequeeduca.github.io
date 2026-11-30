@@ -1,0 +1,8 @@
+﻿# Guia interna de publicacion (no forma parte del sitio)
+PUBLICAR.md
+
+# Sistema
+Thumbs.db
+.DS_Store
+# Imagen antigua de instalaciones: ya no la usa ningun HTML
+img/instalaciones.svg
