@@ -290,7 +290,6 @@ a { color: var(--azul-oscuro); }
 .ph-mapa { background: #EAF4FF; }
 .ph-plano { background: #FFF3D6; }
 .ph-qr { background: #F3E9FF; min-height: 220px; }
-.ph-video { background: #FFE9E4; }
 .ph-juego { background: #E7F9F1; min-height: 300px; }
 
 .dos-columnas {
