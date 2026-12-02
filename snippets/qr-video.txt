@@ -13,10 +13,18 @@ CÓDIGO HTML (bloque "Código de inserción"):
   <p style="font-size:20px;font-weight:bold;color:#2B2B4C;margin:0 0 8px;">
     Video de bienvenida
   </p>
-  <p style="font-size:16px;color:#55557A;margin:0;">
+  <p style="font-size:16px;color:#55557A;margin:0 0 16px;">
     Apunta la cámara del celular al código y descubre cómo se ve aprender jugando.
   </p>
+  <a href="https://www.youtube.com/watch?v=ZdyZ0i2SCHQ"
+     target="_blank" rel="noopener"
+     style="display:inline-block;background:#1C63C9;color:#FFFFFF;font-size:16px;font-weight:bold;
+            text-decoration:none;padding:14px 26px;border-radius:999px;">
+    Ver el video en YouTube
+  </a>
 </div>
+
+(El enlace es el respaldo para quien no pueda escanear el QR.)
 
 ---------------------------------------------------------------
 IMÁGENES QR GENERADAS (carpeta img/)
@@ -24,13 +32,16 @@ IMÁGENES QR GENERADAS (carpeta img/)
 img/qr-video.png   512x512 px  (para subir a Google Sites)
 img/qr-video.svg   512x512 px  (versión vectorial)
 
-*** IMPORTANTE: el QR actual apunta a un enlace de ejemplo. ***
-Cuando tengas el enlace real del video (YouTube no listado),
-vuelve a generarlo con este enlace:
+*** ESTADO: QR YA GENERADO CON EL ENLACE REAL ***
+Codificado y verificado (se descodificó para comprobarlo):
 
-  https://api.qrserver.com/v1/create-qr-code/?size=512x512&data=AQUI_VA_TU_ENLACE
+  https://www.youtube.com/watch?v=ZdyZ0i2SCHQ
 
-o genera el QR en cualquier generador gratuito con esa URL.
+Si algún día cambias el enlace del video, vuelve a generarlo así:
+
+  https://api.qrserver.com/v1/create-qr-code/?size=512x512&margin=32&data=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DCAMBIAR
+
+o genera el QR en cualquier generador gratuito con la URL nueva.
 
 ---------------------------------------------------------------
 TEXTO PARA ACOMPAÑAR EL QR

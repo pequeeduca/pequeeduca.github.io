@@ -24,7 +24,7 @@ floorplanner.txt         Plano de Floor Planner (imagen o iframe)
 
 IMÁGENES PARA SUBIR A SITES
 ---------------------------
-img/qr-video.png         Código QR 512x512 (regenerar con el enlace real)
+img/qr-video.png         Código QR 512x512 del video (ya apunta al enlace real)
 img/cc-by.svg            Distintivo de la licencia CC BY 4.0
 img/hero.svg             Ilustración del banner de Inicio
 img/mision.svg           Ilustración de la Misión
@@ -32,10 +32,16 @@ img/vision.svg           Ilustración de la Visión
 img/plano-90m2.jpg     Plano real de las instalaciones (banner)
 img/juegos.svg           Ilustración de los juegos
 
+HECHO
+-----
+- Enlace del video → https://www.youtube.com/watch?v=ZdyZ0i2SCHQ
+- QR del video regenerado y verificado (img/qr-video.png)
+
 PENDIENTE (datos tuyos)
 -----------------------
-- Enlace del video (YouTube no listado) → regenerar el QR
 - Enlaces reales de las redes sociales → reemplazar los #
+- Publicar en Google Sites (entrega oficial) y usar esa URL en el QR
+  que ya está dentro del video
 
 NOTA: los bloques de texto largo también pueden pegarse directamente
 como texto normal de Google Sites (Insertar → Texto).

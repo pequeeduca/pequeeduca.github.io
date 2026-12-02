@@ -191,6 +191,6 @@ En **Configuración → Imágenes de marca** sube `favicon/favicon.png`.
 - [x] ~~Plano de Floor Planner~~ → **listo**: preview `img/plano-90m2.jpg` en el banner + enlace de Floor Planner debajo.
 - [x] ~~Logo~~ → **listo**: `img/logo.png` (oso azul sobre fondo blanco) + favicon nuevo.
 - [x] ~~Contacto y redes~~ → **listos**: pequeeduca@gmail.com, WhatsApp 315 858 0552, Facebook Peque Educa, Instagram @PequeEduca.
-- [ ] **Enlace del video** (YouTube no listado) → regenerar el QR del video.
-- [ ] **Enlace del sitio publicado en Google Sites** → generar el QR de la página para el video.
-- [ ] Enlaces reales de las redes sociales → reemplazar los `#`.
+- [x] ~~Enlace del video~~ → **listo**: https://www.youtube.com/watch?v=ZdyZ0i2SCHQ — QR de `img/qr-video.png` regenerado **y verificado** (descodificado, apunta al enlace exacto).
+- [ ] **Sitio publicado en Google Sites** → el QR que ya está dentro del video apunta a la página; hay que publicar en Sites y comprobar que esa sea la URL codificada.
+- [ ] Enlaces reales de las redes sociales → reemplazar los `#` (Facebook, Instagram, YouTube, TikTok).
