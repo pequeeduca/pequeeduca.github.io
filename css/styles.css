@@ -292,6 +292,17 @@ a { color: var(--azul-oscuro); }
 .ph-qr { background: #F3E9FF; min-height: 220px; }
 .ph-juego { background: #E7F9F1; min-height: 300px; }
 
+/* Juegos de Educaplay: una tarjeta por fila y iframe bastante alto
+   para que el juego se vea completo y se pueda jugar cómodamente. */
+.tarjetas-juegos { grid-template-columns: 1fr; }
+.tarjetas-juegos .tarjeta { padding: 26px; }
+.tarjetas-juegos .ph-juego { padding: 14px; min-height: 0; }
+.tarjetas-juegos .ph-juego iframe {
+  display: block;
+  width: 100%;
+  height: 680px;
+}
+
 .dos-columnas {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -454,4 +465,6 @@ a.figura:focus-visible {
   .banner { padding: 44px 0; }
   .seccion { padding: 36px 0; }
   .bloque { padding: 22px; }
+  .tarjetas-juegos .ph-juego { padding: 10px; }
+  .tarjetas-juegos .ph-juego iframe { height: 520px; }
 }
